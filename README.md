@@ -21,7 +21,7 @@ Hoy trabajo en **Customer Success y Soporte Técnico en Invu POS**, donde resuel
 | Proyecto | Descripción | Tecnologías |
 |---|---|---|
 | [Conversor de monedas](https://github.com/Antonioexd/conversor_de_monedas) | App de consola que convierte monedas con tasas en tiempo real de ExchangeRate-API y guarda el historial de conversiones. | Java · Gson · API REST |
-| [Biblioteca personal](https://github.com/Antonioexd/DESARROLLO_VII_ANTONIO_ESTRADA/tree/main/PARCIAL_4) | Web para buscar libros con la API de Google Books, guardarlos en tu biblioteca y escribir reseñas. Login con Google (OAuth). | PHP · MySQL · Google APIs |
+| [Biblioteca personal](https://github.com/Antonioexd/biblioteca-personal) | Web para buscar libros con la API de Google Books, guardarlos en tu biblioteca y escribir reseñas. Login con Google (OAuth). | PHP · MySQL · Google APIs |
 | _Próximamente_ | Proyecto full stack con FastAPI, React y PostgreSQL. | Python · React · PostgreSQL |
 
 ## 📈 Estadísticas
